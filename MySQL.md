@@ -5,3 +5,6 @@ MySQL - это система управления реляционными ба
 ## Документация
 
 https://dev.mysql.com/doc/
+
+## Инструкция к установке
+https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ru
