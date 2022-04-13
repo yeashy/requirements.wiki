@@ -1,1 +1,1 @@
-<h1> [Домой](https://github.com/yeashy/requirements/wiki/Wiki) </h1>
+<h1> <a href="https://github.com/yeashy/requirements/wiki/wiki">Домой</a> </h1>
