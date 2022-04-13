@@ -1,1 +1,1 @@
-<h1 style={textAlign: "center"}> <a href="https://github.com/yeashy/requirements/wiki/wiki">Домой</a> </h1>
+<h1 style={text-align: "center"}> <a href="https://github.com/yeashy/requirements/wiki/wiki">Домой</a> </h1>
