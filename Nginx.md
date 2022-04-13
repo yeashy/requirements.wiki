@@ -9,3 +9,6 @@ Nginx — лидер на рынке веб-серверов в России. М
 ## Документация
 
 https://nginx.org/ru/docs/
+
+## Инструкция к установке
+https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04-ru
